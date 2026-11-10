@@ -1,0 +1,40 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class EnemyBullet : MonoBehaviour
+{
+    public Rigidbody2D rb;
+    public float shotSpeed = 8;
+    public GameObject impactEffect;
+    public float lifeTime;
+    public int damageDealth = 1;    
+    // Start is called before the first frame update
+    void Start()
+    {
+        rb.velocity = transform.up * shotSpeed;
+        lifeTime = Time.time + 2f;
+    }
+
+    void Update()
+    {
+        if(Time.time > lifeTime)
+        {
+            Instantiate(impactEffect, transform.position, transform.rotation);
+            Destroy(gameObject);
+        }
+    }
+
+
+    // Update is called once per frame
+    void OnTriggerEnter2D(Collider2D hitInfo)
+    {
+        Player enemy = hitInfo.GetComponent<Player>();
+        if(enemy != null)
+        {
+            enemy.TakeDamage(damageDealth);
+        }
+        Instantiate(impactEffect, transform.position, transform.rotation);
+        Destroy(gameObject);
+    }
+}
