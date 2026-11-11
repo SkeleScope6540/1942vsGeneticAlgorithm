@@ -10,6 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 6434862202116700144}
   - component: {fileID: -2280274897362711465}
+  - component: {fileID: 7948598465456224091}
+  - component: {fileID: 8150008823169252866}
   m_Layer: 7
   m_Name: Aeroplane
   m_TagString: Untagged
@@ -84,3 +86,69 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &7948598465456224091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3338352403338754577}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe521526b9c06944e95e8ab31f532d82, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rb: {fileID: 8150008823169252866}
+  spriteRenderer: {fileID: -2280274897362711465}
+  speed: 3
+  checkpoints:
+  - {x: -6, y: 2.5}
+  - {x: -2.5, y: 2.5}
+  - {x: -1, y: 1}
+  - {x: -2.5, y: -0.5}
+  - {x: -4, y: 1}
+  - {x: -2.5, y: 2.5}
+  - {x: 2.5, y: 2.5}
+  - {x: 4, y: 1}
+  - {x: 2.5, y: -0.5}
+  - {x: 1, y: 1}
+  - {x: 2.5, y: 2.5}
+  - {x: 6, y: 2.5}
+  currentDestination: 0
+  direction: {x: 0, y: 0}
+  bulletPrefab: {fileID: 0}
+  up: {fileID: -1334834283, guid: 05bcec83a8ecefd4381ddfc207e65ae2, type: 3}
+  upRight: {fileID: -76461706, guid: 05bcec83a8ecefd4381ddfc207e65ae2, type: 3}
+  right: {fileID: 721692364, guid: 05bcec83a8ecefd4381ddfc207e65ae2, type: 3}
+  downRight: {fileID: 1957030132, guid: 05bcec83a8ecefd4381ddfc207e65ae2, type: 3}
+  down: {fileID: -1303950985, guid: 05bcec83a8ecefd4381ddfc207e65ae2, type: 3}
+  downLeft: {fileID: 2080163326, guid: 05bcec83a8ecefd4381ddfc207e65ae2, type: 3}
+  left: {fileID: -168534627, guid: 05bcec83a8ecefd4381ddfc207e65ae2, type: 3}
+  upLeft: {fileID: 1040777155, guid: 05bcec83a8ecefd4381ddfc207e65ae2, type: 3}
+--- !u!50 &8150008823169252866
+Rigidbody2D:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3338352403338754577}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDrag: 0
+  m_AngularDrag: 0.05
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0

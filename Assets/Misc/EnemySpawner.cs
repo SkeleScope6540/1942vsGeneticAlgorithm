@@ -17,7 +17,10 @@ public class EnemySpawner : MonoBehaviour
 
     IEnumerator NextWaveTimer(float duration)
     {
-        Instantiate(waves[currentWave], positions[currentWave].position, Quaternion.identity);
+        if(waves[currentWave] != null && positions[currentWave] != null)
+        {
+            Instantiate(waves[currentWave], positions[currentWave].position, Quaternion.identity);
+        }
         yield return new WaitForSeconds(duration);
         currentWave++;
         if(currentWave<waves.Length)    StartCoroutine(NextWaveTimer(nextWaveDuration));

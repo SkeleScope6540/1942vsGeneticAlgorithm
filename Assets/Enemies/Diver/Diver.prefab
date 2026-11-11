@@ -117,9 +117,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   rb: {fileID: -6297564879837525144}
   speed: -6
-  horSpeed: 0
+  horSpeed: -0.25
   flipPoint: -4.4
   animator: {fileID: 7875487703920163824}
+  randomHorizontalSpeed: 0
+  rangeHorizontal: 1.1
 --- !u!61 &7419650483944978047
 BoxCollider2D:
   m_ObjectHideFlags: 0

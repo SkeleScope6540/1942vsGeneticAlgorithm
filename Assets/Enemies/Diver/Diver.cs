@@ -10,11 +10,15 @@ public class Diver : MonoBehaviour
     public float horSpeed = 0;
     public float flipPoint = -4.4f; //Punto y al quale girare, ovviamente dipende dal mondo di gioco
     public Animator animator;
-    public float rangeHorizontal = 3f;
+    public bool randomHorizontalSpeed = false;
+    public float rangeHorizontal = 1.1f;
 
     void Start()
     {
-        horSpeed = Random.Range(-rangeHorizontal, rangeHorizontal);
+        if(randomHorizontalSpeed)
+        {
+            horSpeed = Random.Range(-rangeHorizontal, rangeHorizontal);
+        }
         rb.velocity = new Vector2(horSpeed, speed);
         animator = GetComponent<Animator>();
         animator.SetBool("Flipped", false);
