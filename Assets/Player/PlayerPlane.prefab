@@ -137,7 +137,7 @@ MonoBehaviour:
   playerBulletMask:
     serializedVersion: 2
     m_Bits: 256
-  flySpeed: 8
+  flySpeed: 6
   animator: {fileID: 6708342016484632183}
   health: 0
   maxHealth: 3
@@ -150,6 +150,7 @@ MonoBehaviour:
   deathEffect: {fileID: 693208297577711964, guid: cd21b72633cea6e4b938cd5a3bf76764, type: 3}
   bullet: {fileID: 211942717642955211, guid: 46882fbe298cae748a1ad0f1f7fa998b, type: 3}
   fp1: {fileID: 8392703940204269605}
+  heartManager: {fileID: 0}
 --- !u!95 &6708342016484632183
 Animator:
   serializedVersion: 5
@@ -207,7 +208,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    oldSize: {x: 1.1428572, y: 1.1428572}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0

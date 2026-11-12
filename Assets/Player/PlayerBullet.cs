@@ -21,6 +21,7 @@ public class PlayerBullet : MonoBehaviour
         if(Time.time > lifeTime)
         {
             Instantiate(impactEffect, transform.position, transform.rotation);
+            GameObject.Find("Statistics").GetComponent<Statistics>().MissedShot();
             Destroy(gameObject);
         }
     }
@@ -33,6 +34,11 @@ public class PlayerBullet : MonoBehaviour
         if(enemy != null)
         {
             enemy.TakeDamage(damageDealth);
+            GameObject.Find("Statistics").GetComponent<Statistics>().HitShot();
+        }
+        else
+        {
+            GameObject.Find("Statistics").GetComponent<Statistics>().MissedShot();
         }
         Instantiate(impactEffect, transform.position, transform.rotation);
         Destroy(gameObject);

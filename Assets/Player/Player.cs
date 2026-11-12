@@ -21,6 +21,7 @@ public class Player : MonoBehaviour
     public GameObject deathEffect;
     public GameObject bullet;
     public Transform fp1;
+    public HeartManager heartManager;
 
     void Awake()
     {
@@ -85,6 +86,7 @@ public class Player : MonoBehaviour
     void Die()
     {
         Instantiate(deathEffect, transform.position, transform.rotation);
+        GameObject.Find("Statistics").GetComponent<Statistics>().SetStatus("Dead");
         Destroy(gameObject);
     }
 
@@ -93,6 +95,7 @@ public class Player : MonoBehaviour
         if(!iFramesActive)
         {
             health -= damageTaken;
+            if(heartManager)heartManager.DrawHearts(health);
             StartCoroutine(IFrames(1f));
         }
     }
