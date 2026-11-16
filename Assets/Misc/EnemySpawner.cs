@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class EnemySpawner : MonoBehaviour
@@ -8,20 +9,34 @@ public class EnemySpawner : MonoBehaviour
     public GameObject [] waves;
     public float [] pauseAfterWave;
     public int currentWave = 0;
+    public LayerMask enemyMask;
+    public Coroutine currentCoroutine;
+    public List<GameObject> activeWaves = new List<GameObject>();
 
     void Start()
     {
-        StartCoroutine(NextWaveTimer());
+        currentCoroutine = StartCoroutine(NextWaveTimer());
     }
 
     IEnumerator NextWaveTimer()
     {
         if(waves[currentWave] != null)
         {
-            Instantiate(waves[currentWave]);
+            activeWaves.Add(Instantiate(waves[currentWave]));
         }
         if(pauseAfterWave[currentWave] != 0)    yield return new WaitForSeconds(pauseAfterWave[currentWave]);
         currentWave++;
-        if(currentWave<waves.Length)    StartCoroutine(NextWaveTimer());
+        if(currentWave<waves.Length)    currentCoroutine = StartCoroutine(NextWaveTimer());
+    }
+
+    public void Reset()
+    {
+        if(currentCoroutine != null)    StopCoroutine(currentCoroutine);
+        currentWave = 0;
+        foreach(GameObject w in activeWaves) Destroy(w);
+        activeWaves.Clear();
+        Collider2D[] enemiesOnScreen = Physics2D.OverlapCircleAll(transform.position, 30, enemyMask);
+        foreach(Collider2D e in enemiesOnScreen) Destroy(e.gameObject);
+        StartCoroutine(NextWaveTimer());
     }
 }

@@ -23,6 +23,12 @@ public class EnemyHealth : MonoBehaviour
             player.TakeDamage(1);
             Explode();
         }
+        GAAgentPlane gaplayer = collision.GetComponent<GAAgentPlane>();
+        if(gaplayer)
+        {
+            gaplayer.TakeDamage(1);
+            Explode();
+        }
     }
 
     public void TakeDamage(int damageTaken)

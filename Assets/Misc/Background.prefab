@@ -281,6 +281,38 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 03e4a759614701149ab59f0e4b9e42c8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  waves: []
-  pauseAfterWave: []
+  waves:
+  - {fileID: 0}
+  - {fileID: 4165539771356588290, guid: 1352e7ad9b2205745849d1d217463227, type: 3}
+  - {fileID: 4165539771356588290, guid: a834f9694ce166b40bed00357c50be4e, type: 3}
+  - {fileID: 4165539771356588290, guid: 7292fc9a8b4806f41bc8e31d54458abf, type: 3}
+  - {fileID: 4165539771356588290, guid: 0df1e981d90129f45aa83864d1911a88, type: 3}
+  - {fileID: 6156231890064509596, guid: a82ede71d43ba714fac593ea556f60fe, type: 3}
+  - {fileID: 4165539771356588290, guid: 0c2e39c0804566c4fadac20dd5eb2efd, type: 3}
+  - {fileID: 4165539771356588290, guid: fdb1307d3e2d91b41960966a0e5f3f07, type: 3}
+  - {fileID: 6156231890064509596, guid: b36b38908d56ac848a0a700cdd1c840d, type: 3}
+  - {fileID: 4165539771356588290, guid: 0c2e39c0804566c4fadac20dd5eb2efd, type: 3}
+  - {fileID: 3338352403338754577, guid: 09fd41ac4d0bb4646a8b43ee1f77aaed, type: 3}
+  - {fileID: 4165539771356588290, guid: 0c2e39c0804566c4fadac20dd5eb2efd, type: 3}
+  - {fileID: 4165539771356588290, guid: 0c2e39c0804566c4fadac20dd5eb2efd, type: 3}
+  - {fileID: 4165539771356588290, guid: fdb1307d3e2d91b41960966a0e5f3f07, type: 3}
+  pauseAfterWave:
+  - 2
+  - 3
+  - 3
+  - 1.5
+  - 1.5
+  - 1.5
+  - 4.5
+  - 3
+  - 1.5
+  - 4.5
+  - 3
+  - 3
+  - 3
+  - 0
   currentWave: 0
+  enemyMask:
+    serializedVersion: 2
+    m_Bits: 128
+  activeWaves: []

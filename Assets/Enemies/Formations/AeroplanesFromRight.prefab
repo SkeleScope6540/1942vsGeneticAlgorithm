@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4622360689209595057}
   - component: {fileID: 2862888920050650042}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: AeroplanesFromRight
   m_TagString: Untagged
   m_Icon: {fileID: 0}

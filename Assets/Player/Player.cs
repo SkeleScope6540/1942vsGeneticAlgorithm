@@ -86,7 +86,6 @@ public class Player : MonoBehaviour
     void Die()
     {
         Instantiate(deathEffect, transform.position, transform.rotation);
-        GameObject.Find("Statistics").GetComponent<Statistics>().SetStatus("Dead");
         Destroy(gameObject);
     }
 

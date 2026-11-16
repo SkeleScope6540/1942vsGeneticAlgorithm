@@ -7,19 +7,28 @@ public class Statistics : MonoBehaviour
 {
     public Text score;
     public Text accuracy;
-    public Text status;
     public Text currentPlayer;
 
     public int currentScore = 0;
     public int missedShots = 0;
     public int hitShots = 0;
-    public string playerStatus = "Alive";
+    public float accuracyValue = 0;
     public string playerName = "Human";
 
     void Start()
     {
         AdjustScore(currentScore);
         accuracy.text = "0%";
+    }
+
+    public void Reset()
+    {
+        currentScore = 0;
+        missedShots = 0;
+        hitShots = 0;
+        accuracyValue = 0;
+        accuracy.text = "0%";
+        score.text = ""+0;
     }
 
     public void AdjustScore(int added)
@@ -31,19 +40,15 @@ public class Statistics : MonoBehaviour
     public void MissedShot()
     {
         missedShots++;
-        accuracy.text = ""+((float)hitShots/(hitShots+missedShots))*100f+"%";
+        accuracyValue = (float)hitShots/(hitShots+missedShots)*100f;
+        accuracy.text = accuracyValue+"%";
     }
 
     public void HitShot()
     {
         hitShots++;
-        accuracy.text = ""+(float)hitShots/(hitShots+missedShots)*100f+"%";
-    }
-
-    public void SetStatus(string s)
-    {
-        playerStatus = s;
-        status.text = playerStatus;
+        accuracyValue = (float)hitShots/(hitShots+missedShots)*100f;
+        accuracy.text = accuracyValue+"%";
     }
 
     public void SetPlayerName(string s)
