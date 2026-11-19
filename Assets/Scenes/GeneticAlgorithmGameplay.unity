@@ -1849,6 +1849,7 @@ MonoBehaviour:
   currentScore: 0
   missedShots: 0
   hitShots: 0
+  accuracyValue: 0
   playerName: Gen. Alg.
 --- !u!1 &1963808684
 GameObject:
@@ -2209,9 +2210,25 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2114956518}
     - target: {fileID: 8732335280671933767, guid: b69edc54fe1427f4c960f81db802b698, type: 3}
+      propertyPath: lenghtOfGenome
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8732335280671933767, guid: b69edc54fe1427f4c960f81db802b698, type: 3}
+      propertyPath: simulationSpeed
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8732335280671933767, guid: b69edc54fe1427f4c960f81db802b698, type: 3}
       propertyPath: currentPlayerRef
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 8732335280671933767, guid: b69edc54fe1427f4c960f81db802b698, type: 3}
+      propertyPath: numberOfIndividuals
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8732335280671933767, guid: b69edc54fe1427f4c960f81db802b698, type: 3}
+      propertyPath: currentGenerationText
+      value: 
+      objectReference: {fileID: 327255630}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

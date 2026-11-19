@@ -1,0 +1,5 @@
+﻿--- Run avviata il 19/11/2026 11:19:37 ---
+-- Generazione 1
+Agente 0: 0 vite rimaste, punteggio: 300, precisione: 30, comandi eseguiti: nsusrldurnlsuldnlndurlnrlurusrruuulrnnnrldlrldnnsrunnudnludlnsnllurdunnssslsdnddunnnnulldrdsudddusnr
+Agente 1: 1 vite rimaste, punteggio: 200, precisione: 16,66667, comandi eseguiti: russrnsuuddrdnldnudursddrsnslndldulsndnrnndudursdddsuddslrrrlulrdlssnluuldlnddddrlldnnrurdundluurnnn
+Agente 2: 2 vite rimaste, punteggio: 200, precisione: 25, comandi eseguiti: ssnsnnrlldrduuunlldlsnsdnnnldrsrrrsudnudnlnluslnunrnsnnlludsudusldullnnudusrsrsldslsndsunulnnusndlnr

@@ -1,0 +1,12 @@
+﻿--- Run avviata il 19/11/2026 11:20:12 ---
+-- Generazione 1
+Agente 0: 0 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nurdnnuuldrsudndundnrsurdrsdudnnsullrulurunsnulrunrurrsrnsdrdlldurrrlrsdusddunldndrsunuduulrulunulls
+Agente 1: 0 vite rimaste, punteggio: 400, precisione: 50, comandi eseguiti: runudduldsdlndsssrlrlndrrllrdlsunuurdurslnnldsdululnuulnurursudurrursunluudsrunnsdndrudsusussnrulnns
+Agente 2: 0 vite rimaste, punteggio: 300, precisione: 37,5, comandi eseguiti: lnssdrdnnrdsddrrrssdlrulddrlrudnrlusnsulunrnursdnrdurdddlrrrrrrlndnunrsrusnnlusurdsnsnrldndsllruldrs
+Agente 3: 0 vite rimaste, punteggio: 300, precisione: 30, comandi eseguiti: susnlllnrssurususrrnrduuurlrsndsslllnrdnunlldlrnrrrnulrrslrsnrunsdsllduuslrnundnrsrnlsldsulddnnurunr
+Agente 4: 0 vite rimaste, punteggio: 200, precisione: 20, comandi eseguiti: uuddlnsdrdussrnlrlrduudlunussrlldsunslsulrsrlrlusslrrllrnlnlnrlsrluudnlnnrlunrllnrllusrdnrnruslnnrrn
+Agente 5: 0 vite rimaste, punteggio: 500, precisione: 41,66667, comandi eseguiti: ndslrddsddsrnddnlslussuudllnsnrnurlnrdrlnldunsnrlsnlrddluddduudlsludluluuudsuslrurrlndrlrssdnrnurlrr
+Agente 6: 0 vite rimaste, punteggio: 300, precisione: 60, comandi eseguiti: nslrulunlluurunurnlldulnrdludnrdsusuldrnlnlusrrsulldnnssllullurursurrsnldlussuslsrnllurrsrrulrnssdrn
+Agente 7: 0 vite rimaste, punteggio: 1000, precisione: 71,42857, comandi eseguiti: ruduurdrnnslduusdndnsndrdlsslsrsddrlnlrlsududsdlrurndnrlnuslnsrlssrdldrnrlrlunnrrrudrrldrssrddlddsru
+Agente 8: 0 vite rimaste, punteggio: 1300, precisione: 54,16667, comandi eseguiti: ddnsudrslrsurdsurdsnudrsnuuudsdundsdddurdlsslsssdnnnndsllddnsrsdsnlddnslssssrdnlsuuulurrlulrrdlulnrd
+Agente 9: 0 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: ddlnlurnsndrnlnlrdunlssunsdldnnulrrsduudsduusssllnnurrdsrslnrruunludrdddllnrnrululdunusllurrdsrunuds

@@ -96,7 +96,7 @@ public class GAAgentPlane : MonoBehaviour
 
     void TerminateExecution()
     {
-        geneticAlgorithm.AgentPing(statistics.currentScore, health, statistics.accuracyValue, statistics.hitShots, statistics.missedShots, transform.position);
+        geneticAlgorithm.AgentPing(statistics.currentScore, health, statistics.accuracyValue, statistics.hitShots, statistics.missedShots);
         Die();
     }
 

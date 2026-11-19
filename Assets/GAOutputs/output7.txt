@@ -1,0 +1,12 @@
+﻿--- Run avviata il 19/11/2026 11:59:07 ---
+-- Generazione 1
+Agente 0: fitness: 1150 2 vite rimaste, punteggio: 700, precisione: 36,84211, comandi eseguiti: dunlnnsddrnlurnsusnulsrudsrlrdssrrnndlrdsssnsuurrnsduusndrulsrlnnlunlnrnunruddnnddldrlruduruusssslus
+Agente 1: fitness: -175 0 vite rimaste, punteggio: 400, precisione: 31,25, comandi eseguiti: dlrlslrruunsnrrlndnnulduunusslddsrnlsdnnusdsdussnnrrdruullrssdrdnnuuuddddsldrsslsrrrurnlurdlulddsusl
+Agente 2: fitness: 950 3 vite rimaste, punteggio: 300, precisione: 22,22222, comandi eseguiti: nssrrrddlulundsruusudunuudrrudsddlssnsrlrldduludnuusslluurlnrursnnrdllslnrsuslsnllrrdusldsrnddrrrull
+Agente 3: fitness: 1200 0 vite rimaste, punteggio: 900, precisione: 81,81818, comandi eseguiti: dlnulnrrrrsrrsdnrrrnnrlnluuursdndnsdusnrunndrnsrlsnuudruunlsurldldlsruunnddullslunrdndrsusrsdurrdlsn
+Agente 4: fitness: 225 0 vite rimaste, punteggio: 600, precisione: 40, comandi eseguiti: nsruudldnrnlnusuusdluuuslslsnslddllsdrursrsnllndddusdsdllsrlnluusnnrdnlrrslrnndrnnrrludllnnulunsndll
+Agente 5: fitness: 1625 1 vite rimaste, punteggio: 1000, precisione: 66,66666, comandi eseguiti: ssunrnnnndrrsdslrullnssnsnrndsrrsnrrdurnudlnunddrldulnsndnrlsuudlsndnnlnnnussrurundrldlunddrnrddnnln
+Agente 6: fitness: -525 0 vite rimaste, punteggio: 200, precisione: 15,38461, comandi eseguiti: uudnussrdunududrrsnsnrnurslrsdlrusnrsrsdnrududusdlnnrrlsldnsuunnsnluunndndddlssnunlduslnssudrddlludn
+Agente 7: fitness: 925 2 vite rimaste, punteggio: 700, precisione: 31,81818, comandi eseguiti: urnudsdnsdusnusrrsurlsunsrlrndnndlldudsunnsdurdrllusrsnssdnrsdsrrurnrdludlsusnsrnslrrsndruulrnrsnslr
+Agente 8: fitness: 1875 2 vite rimaste, punteggio: 900, precisione: 58,82353, comandi eseguiti: nnnssrnlsuussudlrrldsslsurdldrrsurnnnusluurudrldsndslndlndllnrdduulllnsdurnnrdlrrldnnnlsslnsurudnull
+Agente 9: fitness: 1225 1 vite rimaste, punteggio: 800, precisione: 56,25, comandi eseguiti: dsusdsnllrnludnurdnsslrdrunusuduluddnluldrrnsldduruussrunnuslsnlnslrdrddundldlnrsullulullludndnsddsu

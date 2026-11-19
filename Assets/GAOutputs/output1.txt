@@ -1,0 +1,14 @@
+﻿--- Run avviata il 19/11/2026 11:05:31 ---
+-- Generazione 1
+Agente 0: 3 vite rimaste, punteggio: 600, precisione: 42,85714
+-- Generazione 1
+Agente 1: 1 vite rimaste, punteggio: 1100, precisione: 50
+-- Generazione 1
+Agente 2: 0 vite rimaste, punteggio: 500, precisione: 71,42857
+-- Generazione 1
+Agente 3: 3 vite rimaste, punteggio: 500, precisione: 41,66667
+-- Generazione 1
+Agente 4: 1 vite rimaste, punteggio: 400, precisione: 28,57143
+-- Generazione 1
+Agente 5: 0 vite rimaste, punteggio: 1100, precisione: 64,70588
+-- Generazione 1
