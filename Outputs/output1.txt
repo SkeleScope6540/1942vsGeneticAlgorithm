@@ -1,0 +1,12 @@
+﻿--- Run avviata il 23/11/2026 15:56:12 ---
+-- Generazione 1
+-- Ciclo 1
+Agente 0: fitness: 2050 2 vite rimaste, punteggio: 700, precisione: 76,92308, comandi eseguiti: dsund
+Agente 1: fitness: 2250 3 vite rimaste, punteggio: 600, precisione: 61,53846, comandi eseguiti: unsrd
+Agente 2: fitness: 1650 2 vite rimaste, punteggio: 600, precisione: 53,84615, comandi eseguiti: urndr
+Agente 3: fitness: 2650 3 vite rimaste, punteggio: 800, precisione: 73,33334, comandi eseguiti: nsrss
+Agente 4: fitness: 1900 2 vite rimaste, punteggio: 700, precisione: 64,28571, comandi eseguiti: dnsrr
+
+
+--- Run terminata il 23/11/2026 15:56:50 ---
+--- Stringa migliore: rlsurrnursrdldnndldssdnrlrundldsdnrlssnnlsunluunnuslrrdnsdndssdnd

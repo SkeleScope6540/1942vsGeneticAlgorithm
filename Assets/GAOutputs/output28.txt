@@ -1,0 +1,18 @@
+﻿--- Run avviata il 19/11/2026 16:23:00 ---
+-- Generazione 1
+-- Ciclo 1
+Agente 0: fitness: 1400 2 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: nunu
+Agente 1: fitness: 1500 2 vite rimaste, punteggio: 400, precisione: 66,66666, comandi eseguiti: ssln
+Agente 2: fitness: 1900 3 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: dlnr
+Agente 3: fitness: 1400 2 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: rluu
+Agente 4: fitness: 1400 2 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: ldnl
+Agente 5: fitness: 1200 2 vite rimaste, punteggio: 200, precisione: 50, comandi eseguiti: rsrn
+Agente 6: fitness: 1500 2 vite rimaste, punteggio: 400, precisione: 66,66666, comandi eseguiti: suun
+Agente 7: fitness: 2050 3 vite rimaste, punteggio: 400, precisione: 80, comandi eseguiti: slsr
+Agente 8: fitness: 1300 2 vite rimaste, punteggio: 300, precisione: 50, comandi eseguiti: rrdu
+Agente 9: fitness: 1550 2 vite rimaste, punteggio: 400, precisione: 80, comandi eseguiti: sudn
+Agente 10: fitness: 850 1 vite rimaste, punteggio: 300, precisione: 60, comandi eseguiti: rrsl
+Agente 11: fitness: 1900 3 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: ldlu
+-- Best of this cycle
+Agente 1: fitness: 1500 2 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: nunu
+--- Run terminata il 19/11/2026 16:23:38 ---

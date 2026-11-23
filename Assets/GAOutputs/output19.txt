@@ -1,0 +1,28 @@
+﻿--- Run avviata il 19/11/2026 15:32:09 ---
+-- Generazione 1
+-- Ciclo 1
+Agente 0: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: ssdlu
+Agente 1: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: snrsr
+Agente 2: fitness: 1350 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: sdlrd
+Agente 3: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lnsss
+Agente 4: fitness: 1350 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rrrnn
+Agente 5: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: sdnss
+Agente 6: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rndrs
+Agente 7: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rluln
+Agente 8: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: sldnu
+Agente 9: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rnurd
+Agente 10: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: unlld
+Agente 11: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdrr
+Agente 12: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: dnsld
+Agente 13: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lndsd
+Agente 14: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nulls
+Agente 15: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: unnss
+Agente 16: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: drluu
+Agente 17: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: drrds
+Agente 18: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: uuurr
+Agente 19: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lslln
+Agente 20: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: dluud
+Agente 21: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: llund
+Agente 22: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rnldn
+Agente 23: fitness: 1650 3 vite rimaste, punteggio: 100, precisione: 100, comandi eseguiti: suunr
+--- Run terminata il 19/11/2026 15:32:56 ---

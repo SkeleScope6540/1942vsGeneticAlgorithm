@@ -1,0 +1,11 @@
+﻿--- Run avviata il 19/11/2026 15:46:52 ---
+-- Generazione 1
+-- Ciclo 1
+Agente 0: fitness: 2200 3 vite rimaste, punteggio: 500, precisione: 83,33334, comandi eseguiti: ssnu
+Agente 1: fitness: 1200 2 vite rimaste, punteggio: 200, precisione: 50, comandi eseguiti: lrnu
+Agente 2: fitness: 1900 3 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: unnl
+Agente 3: fitness: 1200 2 vite rimaste, punteggio: 200, precisione: 50, comandi eseguiti: rsll
+Agente 4: fitness: 1500 2 vite rimaste, punteggio: 400, precisione: 66,66666, comandi eseguiti: drds
+Agente 5: fitness: 1200 2 vite rimaste, punteggio: 200, precisione: 50, comandi eseguiti: rdds
+Agente 6: fitness: 1150 2 vite rimaste, punteggio: 200, precisione: 40, comandi eseguiti: rurn
+--- Run terminata il 19/11/2026 15:47:16 ---

@@ -1,0 +1,49 @@
+﻿--- Run avviata il 23/11/2026 16:29:32 ---
+-- Generazione 1
+-- Ciclo 1
+Agente 0: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rlsss
+Agente 1: fitness: 1300 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: srnrr
+Agente 2: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: slnru
+Agente 3: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: udsll
+Agente 4: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: ldnun
+Agente 5: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: dldlu
+Agente 6: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rrsun
+Agente 7: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rslln
+Agente 8: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: srunn
+Agente 9: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: dnsuu
+Agente 10: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: llrnd
+Agente 11: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsrnl
+-- Best of this cycle
+Agente 1: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: lsrnl
+Agente 2: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: rrsun
+Agente 3: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: dldlu
+
+
+-- Generazione 1
+-- Ciclo 2
+Agente 0: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsrnl
+Agente 1: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rrrnl
+Agente 2: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: dlrnl
+Agente 3: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: dlsun
+Agente 4: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: dldlu
+Agente 5: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: dldlu
+Agente 6: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rrsun
+Agente 7: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rslln
+Agente 8: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: srunn
+Agente 9: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsrnd
+Agente 10: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rnsun
+Agente 11: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: dldlr
+-- Best of this cycle
+Agente 1: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: rrsun
+Agente 2: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: dldlu
+Agente 3: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: dlsun
+
+
+-- Generazione 1
+-- Ciclo 3
+Agente 0: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rrsun
+Agente 1: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: dlsun
+
+
+--- Run terminata il 23/11/2026 16:29:46 ---
+--- Stringa migliore: 

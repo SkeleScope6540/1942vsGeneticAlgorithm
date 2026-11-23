@@ -1,0 +1,17 @@
+﻿--- Run avviata il 23/11/2026 16:34:30 ---
+-- Generazione 1
+-- Ciclo 1
+Agente 0: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: sulul
+Agente 1: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: srsrn
+Agente 2: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: dsnnl
+Agente 3: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: suslr
+Agente 4: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rnnrs
+Agente 5: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: srunn
+Agente 6: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: unulr
+Agente 7: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: ludsd
+Agente 8: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rrunl
+Agente 9: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rusdn
+
+
+--- Run terminata il 23/11/2026 16:34:35 ---
+--- Stringa migliore: 

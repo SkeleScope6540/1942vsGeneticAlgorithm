@@ -1,0 +1,126 @@
+﻿--- Run avviata il 23/11/2026 14:02:06 ---
+-- Generazione 1
+-- Ciclo 1
+Agente 0: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: sunll
+Agente 1: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: dunlu
+Agente 2: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: ulndn
+Agente 3: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: rdsdn
+Agente 4: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lluul
+Agente 5: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsdds
+Agente 6: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: ulrdl
+Agente 7: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdls
+Agente 8: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsdld
+Agente 9: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: ursnd
+Agente 10: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nnlul
+Agente 11: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: llsrn
+-- Best of this cycle
+Agente 1: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: llsrn
+Agente 2: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: nrdls
+Agente 3: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: lsdds
+
+
+-- Generazione 1
+-- Ciclo 2
+Agente 0: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: llsrn
+Agente 1: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrsrn
+Agente 2: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lssrn
+Agente 3: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsdls
+Agente 4: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsdds
+Agente 5: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsdds
+Agente 6: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: ulrdl
+Agente 7: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdls
+Agente 8: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsdld
+Agente 9: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: llsru
+Agente 10: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdln
+Agente 11: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsddl
+-- Best of this cycle
+Agente 1: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: lsddl
+Agente 2: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: nrdls
+Agente 3: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdln
+
+
+-- Generazione 1
+-- Ciclo 3
+Agente 0: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsddl
+Agente 1: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrddl
+Agente 2: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrddl
+Agente 3: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdls
+Agente 4: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdln
+Agente 5: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsdds
+Agente 6: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: ulrdl
+Agente 7: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdls
+Agente 8: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsdld
+Agente 9: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsdrl
+Agente 10: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdrs
+Agente 11: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdlu
+-- Best of this cycle
+Agente 1: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: nrdls
+Agente 2: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: lsdds
+Agente 3: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: nrdls
+
+
+-- Generazione 1
+-- Ciclo 4
+Agente 0: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdls
+Agente 1: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsdls
+Agente 2: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdls
+Agente 3: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdds
+Agente 4: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdls
+Agente 5: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsdds
+Agente 6: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: ulrdl
+Agente 7: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdls
+Agente 8: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsdld
+Agente 9: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdll
+Agente 10: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lndds
+Agente 11: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lrdls
+-- Best of this cycle
+Agente 1: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: lndds
+Agente 2: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: nrdls
+Agente 3: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: nrdls
+
+
+-- Generazione 1
+-- Ciclo 5
+Agente 0: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lndds
+Agente 1: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdds
+Agente 2: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdds
+Agente 3: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdls
+Agente 4: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdls
+Agente 5: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsdds
+Agente 6: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: ulrdl
+Agente 7: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdls
+Agente 8: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsdld
+Agente 9: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nndds
+Agente 10: fitness: 1650 3 vite rimaste, punteggio: 100, precisione: 100, comandi eseguiti: nldls
+Agente 11: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdlu
+-- Best of this cycle
+Agente 1: fitness: 1650 3 vite rimaste, punteggio: 100, precisione: 100, comandi eseguiti: nldls
+Agente 2: fitness: 1500 3 vite rimaste, punteggio: 0, precisione: NaN, comandi eseguiti: nrdls
+Agente 3: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdlu
+
+
+-- Generazione 2
+-- Ciclo 1
+-- Generazione 2
+-- Ciclo 1
+Agente 0: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nldls
+Agente 1: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdls
+Agente 2: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdls
+Agente 3: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nrdls
+Agente 4: fitness: 1550 3 vite rimaste, punteggio: 100, precisione: 33,33333, comandi eseguiti: nrdlu
+Agente 5: fitness: 1350 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsddsrlduu
+Agente 6: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: ulrdlsndsd
+Agente 7: fitness: 1500 3 vite rimaste, punteggio: 100, precisione: 25, comandi eseguiti: nrdlsurlnr
+Agente 8: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: lsdldnnsns
+Agente 9: fitness: 1350 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nldlu
+Agente 10: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nndls
+Agente 11: fitness: 1400 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: srdlu
+-- Best of this cycle
+Agente 1: fitness: 1550 3 vite rimaste, punteggio: 100, precisione: 33,33333, comandi eseguiti: nrdlu
+Agente 2: fitness: 1500 3 vite rimaste, punteggio: 100, precisione: 25, comandi eseguiti: nrdlsurlnr
+Agente 3: fitness: 1450 3 vite rimaste, punteggio: 0, precisione: 0, comandi eseguiti: nndls
+
+
+-- Generazione 2
+-- Ciclo 2
+--- Run terminata il 23/11/2026 14:03:00 ---

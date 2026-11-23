@@ -1,0 +1,9 @@
+﻿--- Run avviata il 23/11/2026 16:34:04 ---
+-- Generazione 1
+-- Ciclo 1
+Agente 0: fitness: 1700 0 vite rimaste, punteggio: 1500, precisione: 55,55556, comandi eseguiti: dnsss
+
+
+--- Run terminata il 23/11/2026 16:34:27 ---
+--- Stringa migliore: rlsurrnursrdldnndldssdnrlrundldsdnrlssnnlsunluunnuslrrdnsdndssdndsrsrusdsnrdrlsllsusdursuu
+        if(gaInpurlsurrnursrdldnndldssdnrlrundldsdnrlssnnlsunluunnuslrrdnsdndssdndsrsrusdsnrdrlsllsusdursuu

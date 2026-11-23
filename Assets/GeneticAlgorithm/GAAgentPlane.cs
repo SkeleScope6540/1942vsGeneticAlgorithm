@@ -37,6 +37,7 @@ public class GAAgentPlane : MonoBehaviour
         health = maxHealth;   
         heartManager = GameObject.Find("LivesText").GetComponent<HeartManager>();
         statistics = GameObject.Find("Statistics").GetComponent<Statistics>();
+        heartManager.DrawHearts(health);
     }
 
     public void SetCommandListAndStart(int agentNumber, string commandList, float timeInBetweenCommands, GeneticAlgorithm ga)

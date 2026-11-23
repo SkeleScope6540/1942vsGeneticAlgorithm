@@ -1,0 +1,60 @@
+﻿--- Run avviata il 19/11/2026 15:43:19 ---
+-- Generazione 1
+-- Ciclo 1
+Agente 0: fitness: 1700 3 vite rimaste, punteggio: 200, precisione: 50, comandi eseguiti: lnlsn
+Agente 1: fitness: 1800 3 vite rimaste, punteggio: 300, precisione: 50, comandi eseguiti: dlnns
+Agente 2: fitness: 1500 2 vite rimaste, punteggio: 400, precisione: 66,66666, comandi eseguiti: sdlln
+Agente 3: fitness: 1200 2 vite rimaste, punteggio: 200, precisione: 50, comandi eseguiti: rndln
+Agente 4: fitness: 1850 3 vite rimaste, punteggio: 300, precisione: 60, comandi eseguiti: lnslu
+Agente 5: fitness: 2050 3 vite rimaste, punteggio: 400, precisione: 80, comandi eseguiti: lsdsd
+Agente 6: fitness: 1850 3 vite rimaste, punteggio: 300, precisione: 60, comandi eseguiti: lurrr
+Agente 7: fitness: 1850 3 vite rimaste, punteggio: 300, precisione: 60, comandi eseguiti: dnuns
+Agente 8: fitness: 1850 3 vite rimaste, punteggio: 300, precisione: 60, comandi eseguiti: udsnr
+Agente 9: fitness: 1200 2 vite rimaste, punteggio: 200, precisione: 50, comandi eseguiti: udldl
+Agente 10: fitness: 1900 3 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: lrnld
+Agente 11: fitness: 1900 3 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: luddl
+Agente 12: fitness: 1350 2 vite rimaste, punteggio: 300, precisione: 60, comandi eseguiti: uudsd
+Agente 13: fitness: 2050 3 vite rimaste, punteggio: 400, precisione: 80, comandi eseguiti: dudsr
+Agente 14: fitness: 1700 2 vite rimaste, punteggio: 500, precisione: 83,33334, comandi eseguiti: ddssr
+Agente 15: fitness: 1800 3 vite rimaste, punteggio: 300, precisione: 50, comandi eseguiti: drsdl
+Agente 16: fitness: 1400 2 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: dunur
+Agente 17: fitness: 1400 2 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: lursu
+Agente 18: fitness: 1300 2 vite rimaste, punteggio: 300, precisione: 50, comandi eseguiti: srlsr
+Agente 19: fitness: 2000 3 vite rimaste, punteggio: 400, precisione: 66,66666, comandi eseguiti: dslrn
+Agente 20: fitness: 1550 2 vite rimaste, punteggio: 400, precisione: 80, comandi eseguiti: slrlr
+Agente 21: fitness: 2000 3 vite rimaste, punteggio: 400, precisione: 66,66666, comandi eseguiti: ussnn
+Agente 22: fitness: 1400 2 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: nullr
+Agente 23: fitness: 1350 2 vite rimaste, punteggio: 300, precisione: 60, comandi eseguiti: snlrn
+Agente 24: fitness: 1400 2 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: nrrrs
+Agente 25: fitness: 2150 3 vite rimaste, punteggio: 500, precisione: 71,42857, comandi eseguiti: snsls
+Agente 26: fitness: 1300 2 vite rimaste, punteggio: 300, precisione: 50, comandi eseguiti: unuun
+Agente 27: fitness: 1400 2 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: urrun
+Agente 28: fitness: 1200 2 vite rimaste, punteggio: 200, precisione: 50, comandi eseguiti: udnun
+Agente 29: fitness: 1400 2 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: dnrdd
+-- Best of this cycle
+Agente 1: fitness: 1500 3 vite rimaste, punteggio: 200, precisione: 50, comandi eseguiti: lnlsn
+Agente 2: fitness: 1500 2 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: urrun
+Agente 3: fitness: 1500 2 vite rimaste, punteggio: 300, precisione: 50, comandi eseguiti: unuun
+Agente 4: fitness: 1500 3 vite rimaste, punteggio: 500, precisione: 71,42857, comandi eseguiti: snsls
+Agente 5: fitness: 1500 2 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: nrrrs
+
+
+-- Generazione 1
+-- Ciclo 2
+Agente 0: fitness: 1850 3 vite rimaste, punteggio: 300, precisione: 60, comandi eseguiti: lnlsn
+Agente 1: fitness: 700 1 vite rimaste, punteggio: 200, precisione: 50, comandi eseguiti: lnlsn
+Agente 2: fitness: 650 1 vite rimaste, punteggio: 200, precisione: 40, comandi eseguiti: lnlsn
+Agente 3: fitness: 1150 2 vite rimaste, punteggio: 200, precisione: 40, comandi eseguiti: lnlsn
+Agente 4: fitness: 650 1 vite rimaste, punteggio: 200, precisione: 40, comandi eseguiti: lnlsn
+Agente 5: fitness: 850 1 vite rimaste, punteggio: 300, precisione: 60, comandi eseguiti: lnlsn
+Agente 6: fitness: 1500 2 vite rimaste, punteggio: 400, precisione: 66,66666, comandi eseguiti: lnlsn
+Agente 7: fitness: 1900 3 vite rimaste, punteggio: 300, precisione: 75, comandi eseguiti: lnlsn
+Agente 8: fitness: 650 1 vite rimaste, punteggio: 200, precisione: 40, comandi eseguiti: lnlsn
+Agente 9: fitness: 1800 3 vite rimaste, punteggio: 300, precisione: 50, comandi eseguiti: dslrn
+Agente 10: fitness: 1200 1 vite rimaste, punteggio: 500, precisione: 83,33334, comandi eseguiti: srlsr
+Agente 11: fitness: 1350 2 vite rimaste, punteggio: 300, precisione: 60, comandi eseguiti: lursu
+Agente 12: fitness: 650 1 vite rimaste, punteggio: 200, precisione: 40, comandi eseguiti: dunur
+Agente 13: fitness: 2050 3 vite rimaste, punteggio: 400, precisione: 80, comandi eseguiti: drsdl
+Agente 14: fitness: 1050 1 vite rimaste, punteggio: 400, precisione: 80, comandi eseguiti: ddssr
+Agente 15: fitness: 1800 3 vite rimaste, punteggio: 300, precisione: 50, comandi eseguiti: dudsr
+--- Run terminata il 19/11/2026 15:45:47 ---
