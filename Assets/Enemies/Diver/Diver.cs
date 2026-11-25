@@ -19,7 +19,7 @@ public class Diver : MonoBehaviour
         {
             horSpeed = Random.Range(-rangeHorizontal, rangeHorizontal);
         }
-        rb.velocity = new Vector2(horSpeed, speed);
+        rb.linearVelocity = new Vector2(horSpeed, speed);
         animator = GetComponent<Animator>();
         animator.SetBool("Flipped", false);
         animator.SetBool("IsFlipping", false);
@@ -35,13 +35,13 @@ public class Diver : MonoBehaviour
 
     IEnumerator Flip(float duration)
     {
-        rb.velocity = new Vector2(0, 0);
+        rb.linearVelocity = new Vector2(0, 0);
         animator.SetBool("IsFlipping", true);
         animator.SetBool("Flipped", true);
 
         yield return new WaitForSeconds(duration);
 
-        rb.velocity = new Vector2(horSpeed, -speed);
+        rb.linearVelocity = new Vector2(horSpeed, -speed);
         animator.SetBool("IsFlipping", false);
     }
 }

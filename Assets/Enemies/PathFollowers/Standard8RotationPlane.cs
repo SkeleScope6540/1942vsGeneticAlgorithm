@@ -30,7 +30,7 @@ public class Standard8RotationPlane : MonoBehaviour
 
     void Update()
     {
-        direction = rb.velocity.normalized;
+        direction = rb.linearVelocity.normalized;
 
         //I valori decimali sono per dare un po' di tolleranza alle animazioni
         if(direction.x > animationTollerance)

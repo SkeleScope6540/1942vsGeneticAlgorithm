@@ -12,7 +12,7 @@ public class EnemyBullet : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        rb.velocity = transform.up * shotSpeed;
+        rb.linearVelocity = transform.up * shotSpeed;
         lifeTime = Time.time + 2f;
     }
 

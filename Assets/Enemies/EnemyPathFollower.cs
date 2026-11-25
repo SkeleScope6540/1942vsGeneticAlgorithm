@@ -61,7 +61,7 @@ public class EnemyPathFollower : MonoBehaviour
                 }
                 else
                 {
-                    rb.velocity = Vector2.zero;
+                    rb.linearVelocity = Vector2.zero;
                     Destroy(gameObject);
                     return;
                 }
@@ -71,6 +71,6 @@ public class EnemyPathFollower : MonoBehaviour
 
         // Aggiorna esclusivamente il vettore velocità senza toccare la rotazione
         MoveDirection = (target - rb.position).normalized;
-        rb.velocity = MoveDirection * speed;
+        rb.linearVelocity = MoveDirection * speed;
     }
 }

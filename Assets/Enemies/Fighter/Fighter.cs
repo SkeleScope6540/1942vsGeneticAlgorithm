@@ -12,7 +12,7 @@ public class Fighter : MonoBehaviour
 
     void Start()
     {
-        rb.velocity = new Vector2(horSpeed, 0);
+        rb.linearVelocity = new Vector2(horSpeed, 0);
         animator = GetComponent<Animator>();
         animator.SetBool("Flipped", false);
         animator.SetBool("IsFlippingLeft", false);
@@ -32,7 +32,7 @@ public class Fighter : MonoBehaviour
 
     IEnumerator Flip(float duration)
     {
-        rb.velocity = new Vector2(0, 0);
+        rb.linearVelocity = new Vector2(0, 0);
         if(horSpeed > 0)
         {
             animator.SetBool("IsFlippingLeft", true);
@@ -49,7 +49,7 @@ public class Fighter : MonoBehaviour
 
         yield return new WaitForSeconds(duration);
 
-        rb.velocity = new Vector2(horSpeed, 0);
+        rb.linearVelocity = new Vector2(horSpeed, 0);
         animator.SetBool("IsFlippingLeft", false);
         animator.SetBool("IsFlippingRight", false);
     }
