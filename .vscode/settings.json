@@ -56,5 +56,6 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "1942vsGeneticAlgorithm.slnx"
+    "dotnet.defaultSolution": "1942vsGeneticAlgorithm.slnx",
+    "git.ignoreLimitWarning": true
 }

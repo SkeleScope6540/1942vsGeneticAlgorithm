@@ -1,0 +1,23 @@
+behaviors:
+  NomeDelTuoAgente:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 1024          # 32-512 per azioni discrete; 512-5120 per continue
+      buffer_size: 10240        # Multiplo di batch_size (es. 10x)
+      learning_rate: 3.0e-4     # Tipico: 1e-5 - 1e-3
+      beta: 5.0e-3              # Entropia (esplorazione): 1e-4 - 1e-2
+      epsilon: 0.2              # Limite di clipping della policy (tipico: 0.1 - 0.3)
+      lambd: 0.95               # Fattore GAE (0.9 - 0.95)
+      num_epoch: 3              # Passaggi sul buffer per aggiornamento (3 - 10)
+      learning_rate_schedule: linear
+    network_settings:
+      normalize: false          # Utile a true se le osservazioni hanno scale molto diverse
+      hidden_units: 128         # Neuroni per layer
+      num_layers: 2             # Numero di layer nascosti
+    reward_signals:
+      extrinsic:
+        gamma: 0.99             # Fattore di sconto per ricompense future (0.8 - 0.995)
+        strength: 1.0
+    max_steps: 500000           # Durata totale dell'addestramento
+    time_horizon: 64            # Passi raccolti prima di stimare il valore (32 - 2048)
+    summary_freq: 10000

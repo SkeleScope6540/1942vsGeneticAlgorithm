@@ -1,0 +1,18 @@
+Terminale, finestra +, seleziona command prompt
+Per avviare venv
+    venv\Scripts\activate.bat
+
+Inserisci i comandi
+    cd Assets\ReinforcementLearning
+    mlagents-learn 1942_ppo.yaml --run-id=Aereo1942_v1
+
+Alternativamente
+    mlagents-learn 1942_ppo.yaml --run-id=Aereo1942_v1 --time-scale=1 --capture-frame-rate=0 --target-frame-rate=-1
+
+Per riprendere
+    mlagents-learn 1942_ppo.yaml --run-id=Aereo1942_v1 --resume
+
+Per visualizzare i grafici
+    venv\Scripts\activate.bat
+    cd Assets\ReinforcementLearning
+    e poi vai a http://localhost:6006/
