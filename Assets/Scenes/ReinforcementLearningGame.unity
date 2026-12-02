@@ -2487,7 +2487,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6882446919750770671, guid: d17bfab2a5a97514cb0ed6ea2b691111, type: 3}
       propertyPath: m_Name
-      value: ReinforcementLearningPlane
+      value: PPOPlane
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

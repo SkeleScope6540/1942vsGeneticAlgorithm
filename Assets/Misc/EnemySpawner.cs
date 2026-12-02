@@ -26,12 +26,23 @@ public class EnemySpawner : MonoBehaviour
         }
         if(pauseAfterWave[currentWave] != 0)    yield return new WaitForSeconds(pauseAfterWave[currentWave]);
         currentWave++;
-        if(currentWave<waves.Length)    currentCoroutine = StartCoroutine(NextWaveTimer());
+        if(currentWave<waves.Length)    
+        {
+            currentCoroutine = StartCoroutine(NextWaveTimer());
+        }
+        else
+        {
+            Reset();
+        }
     }
 
     public void Reset()
     {
         if(currentCoroutine != null)    StopCoroutine(currentCoroutine);
+        if(GameObject.Find("PPOPLane")!= null)
+        {
+            GameObject.Find("PPOPLane").GetComponent<PPOAgentPlane>().EndEpisode();
+        }
         currentWave = 0;
         foreach(GameObject w in activeWaves) Destroy(w);
         activeWaves.Clear();
